@@ -1,0 +1,6 @@
+{
+  "name": "Marvel Quest: ЕГЭ Задание 21",
+  "description": "Интерактивный визуальный текстовый квест в киновселенной Marvel для отработки 21 задания ЕГЭ по русскому языку (пунктуационный анализ).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
